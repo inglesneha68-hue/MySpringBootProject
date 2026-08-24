@@ -1,4 +1,24 @@
-# MySpringBootProject
+#Dear Sir/Madam,
+As part of requirement gathering for the automation of RC-6 (Annexure 5), we need a few clarifications regarding data sources and field mapping:
+Input/Data Source:
+Will Branch Code & Branch Name be fetched from an existing system/master?
+From which system/report will the Advances as on 30.06.2026, Food Credit and NPA figures be sourced?
+Will these fields be system-generated, uploaded through Excel, or entered manually?
+Food Credit & SAMB/SAR:
+How will Food Credit and SAMB/SAR advances be identified for exclusion from the 50% calculation?
+RC-2 (Annexure 2A):
+Please provide the RC-2 (Annexure 2A) format/sample, as RC-6 total Advances and NPAs need to be tallied with RC-2.
+End User:
+Please confirm the department and role of the end user/banker who will use this application.
+Sample Data:
+Please provide a sample RC-6/source report to help us finalize the field mapping and data flow.
+Regards,
+[Your Name]
+
+
+
+
+MySpringBootProject
 A simple API creation with springboot
 
 
